@@ -1,0 +1,35 @@
+pluginManagement {
+    repositories {
+        // Vendored Maven mirror FIRST (offline builds; AGP + deps).
+        maven { url "file:///home/hatch/.gradle-local-m2" }
+        maven { url "https://www.jitpack.io" }
+
+        google()
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        // Vendored Maven mirror FIRST (offline builds).
+        maven { url "file:///home/hatch/.gradle-local-m2" }
+        maven { url "https://www.jitpack.io" }
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "MultiClone"
+
+include ':app'
+include(":black-reflection")
+include(":compiler")
+include ':Bcore'
