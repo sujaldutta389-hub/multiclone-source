@@ -1,0 +1,38 @@
+MultiClone — NOTICE
+==================
+
+MultiClone is built on open-source software. This NOTICE file records the
+required attribution. It lives in the SOURCE only and is NOT shown in the
+app UI.
+
+Base — NewBlackbox
+------------------
+This app is based on NewBlackbox (https://github.com/ALEX5402/NewBlackbox),
+a virtualization engine + host app, licensed under the Apache License 2.0.
+The full Apache License 2.0 text is in the LICENSE file in this repository.
+
+  Copyright (c) NewBlackbox contributors
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use the NewBlackbox-derived files except in compliance with
+  the License. You may obtain a copy of the License at
+  http://www.apache.org/licenses/LICENSE-2.0
+
+Modifications made for MultiClone (package com.prem.multiclone, app name
+"MultiClone", dark theme, new icon, audio-engine integration, work-profile
+clone mode, and the fixes in PROBLEM-LIST-v2.0.3.md) are the work of the
+MultiClone project. The virtualization engine package
+(top.niunaijun.blackbox, "Bcore") is kept as-is from NewBlackbox so its
+native (JNI) bindings keep working; only the host app was rebranded.
+
+Work-profile clone mode
+-----------------------
+The work-profile ("Work Profile Clone") mode follows the public Android
+Device Policy Controller pattern (DevicePolicyManager / managed profile /
+LauncherApps) as also used by Island (https://github.com/oasisfeng/island,
+Apache-2.0). No Island source code is copied into this project; the mode
+is a fresh implementation against the public Android APIs.
+
+Audio engine
+------------
+The audio engine (audioengine-release.aar) is original MultiClone work
+(built 2026-11-18). It is NOT derived from NewBlackbox or Island.
